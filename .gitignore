@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+uploads/resumes/*
+!uploads/resumes/.gitkeep
+
+test_data/resumes/edge_cases/big_resume.pdf

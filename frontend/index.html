@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CareerTrack | Job applications</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><span class="logo">CT</span> CareerTrack</div><div class="header-right"><span id="connection" class="connection">Connecting…</span><a href="http://127.0.0.1:8002/docs" target="_blank" rel="noopener">API docs ↗</a></div></header>
+<main>
+<section class="intro"><div><h1>Job applications</h1><p>Track your opportunities, interviews and resumes.</p></div><button id="newButton" class="primary">+ New application</button></section>
+<section class="stats" aria-label="Application statistics">
+<div class="stat total"><span>Total applications</span><strong id="total">—</strong></div>
+<div class="stat"><span><i class="dot applied"></i>Applied</span><strong id="Applied">—</strong></div>
+<div class="stat"><span><i class="dot interview"></i>Interview</span><strong id="Interview">—</strong></div>
+<div class="stat"><span><i class="dot offer"></i>Offer</span><strong id="Offer">—</strong></div>
+<div class="stat"><span><i class="dot rejected"></i>Rejected</span><strong id="Rejected">—</strong></div>
+</section>
+<div id="message" role="status" aria-live="polite" class="message" hidden></div>
+<section class="workspace">
+<div class="panel records">
+<div class="panel-top"><div><h2>Applications</h2><p id="resultCount">Loading…</p></div><button id="refresh" class="secondary">Refresh</button></div>
+<div class="filters"><label>Company<input id="search" placeholder="Search company"></label><label>Status<select id="filter"><option value="">All statuses</option><option>Applied</option><option>Interview</option><option>Offer</option><option>Rejected</option></select></label></div>
+<div class="table-wrap"><table><thead><tr><th>Company / role</th><th>Date applied</th><th>Status</th><th>Resume</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="empty" id="empty" hidden>No applications found. Add one or change the filters.</div>
+</div>
+<aside class="panel editor" id="editor"><h2 id="formTitle">New application</h2><p>Enter the details and optionally attach your resume.</p>
+<form id="form">
+<label>Company <span>*</span><input id="company" required maxlength="150" placeholder="e.g. Example Technologies"></label>
+<label>Job role <span>*</span><input id="role" required maxlength="150" placeholder="e.g. Python Developer"></label>
+<div class="pair"><label>Date applied <span>*</span><input id="date" type="date" required></label><label>Status <span>*</span><select id="status" required><option>Applied</option><option>Interview</option><option>Offer</option><option>Rejected</option></select></label></div>
+<label>Job link<input id="link" type="url" placeholder="https://…"></label>
+<label>Notes<textarea id="notes" rows="3" maxlength="5000" placeholder="Interview notes or follow-up"></textarea></label>
+<label class="upload">Resume PDF<input id="resume" type="file" accept="application/pdf,.pdf"><small>Maximum 5 MB. <span id="existingResume"></span></small></label>
+<div class="form-actions"><button type="submit" class="primary" id="save">Add application</button><button id="cancel" type="button" class="secondary">Cancel</button></div>
+</form></aside>
+</section>
+<section id="details" class="panel" hidden><div class="panel-top"><h2>Application details</h2><button id="closeDetails" class="secondary">Close</button></div><dl id="detailList"></dl></section>
+<footer>CareerTrack · Local learning project · FastAPI + PostgreSQL</footer>
+</main><script src="script.js"></script></body></html>

@@ -1,0 +1,4 @@
+FICTIONAL JOB DESCRIPTION
+Role: Data Analyst
+Skills: SQL, Excel, Python
+Responsibilities: build, test, document and collaborate.

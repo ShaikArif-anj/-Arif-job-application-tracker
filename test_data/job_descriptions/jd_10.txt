@@ -1,0 +1,4 @@
+FICTIONAL JOB DESCRIPTION
+Role: IT Support Engineer
+Skills: Windows, ITIL, PowerShell
+Responsibilities: build, test, document and collaborate.

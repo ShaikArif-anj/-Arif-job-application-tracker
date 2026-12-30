@@ -1,0 +1,4 @@
+FICTIONAL JOB DESCRIPTION
+Role: QA Tester
+Skills: Testing, API testing, Python
+Responsibilities: build, test, document and collaborate.

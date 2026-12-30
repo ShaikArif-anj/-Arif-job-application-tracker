@@ -1,0 +1,4 @@
+FICTIONAL JOB DESCRIPTION
+Role: Python Developer
+Skills: Python, FastAPI, SQL
+Responsibilities: build, test, document and collaborate.

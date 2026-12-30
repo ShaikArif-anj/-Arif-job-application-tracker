@@ -1,0 +1,4 @@
+FICTIONAL JOB DESCRIPTION
+Role: Frontend Developer
+Skills: HTML, CSS, JavaScript
+Responsibilities: build, test, document and collaborate.

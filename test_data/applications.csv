@@ -1,0 +1,31 @@
+company,role,date_applied,status,resume_file
+Fictional Company 01,Python Developer,2026-10-10,Applied,resume_01.pdf
+Fictional Company 02,Data Analyst,2026-12-16,Interview,resume_02.pdf
+Fictional Company 03,QA Tester,2026-12-27,Offer,resume_03.pdf
+Fictional Company 04,Frontend Developer,2026-11-25,Rejected,resume_04.pdf
+Fictional Company 05,IT Support Engineer,2026-11-29,Applied,resume_05.pdf
+Fictional Company 06,Python Developer,2026-12-02,Interview,resume_06.pdf
+Fictional Company 07,Data Analyst,2026-12-13,Offer,resume_07.pdf
+Fictional Company 08,QA Tester,2026-12-17,Rejected,resume_08.pdf
+Fictional Company 09,Frontend Developer,2026-10-05,Applied,resume_09.pdf
+Fictional Company 10,IT Support Engineer,2026-10-22,Interview,resume_10.pdf
+Fictional Company 11,Python Developer,2026-12-19,Offer,resume_11.pdf
+Fictional Company 12,Data Analyst,2026-10-16,Rejected,resume_12.pdf
+Fictional Company 13,QA Tester,2026-11-06,Applied,resume_13.pdf
+Fictional Company 14,Frontend Developer,2026-12-26,Interview,resume_14.pdf
+Fictional Company 15,IT Support Engineer,2026-12-27,Offer,resume_15.pdf
+Fictional Company 16,Python Developer,2026-12-19,Rejected,resume_16.pdf
+Fictional Company 17,Data Analyst,2026-12-03,Applied,resume_17.pdf
+Fictional Company 18,QA Tester,2026-12-01,Interview,resume_18.pdf
+Fictional Company 19,Frontend Developer,2026-10-27,Offer,resume_19.pdf
+Fictional Company 20,IT Support Engineer,2026-10-14,Rejected,resume_20.pdf
+Fictional Company 21,Python Developer,2026-12-27,Applied,resume_01.pdf
+Fictional Company 22,Data Analyst,2026-10-20,Interview,resume_02.pdf
+Fictional Company 23,QA Tester,2026-12-05,Offer,resume_03.pdf
+Fictional Company 24,Frontend Developer,2026-10-08,Rejected,resume_04.pdf
+Fictional Company 25,IT Support Engineer,2026-10-02,Applied,resume_05.pdf
+Fictional Company 26,Python Developer,2026-10-22,Interview,resume_06.pdf
+Fictional Company 27,Data Analyst,2026-11-07,Offer,resume_07.pdf
+Fictional Company 28,QA Tester,2026-12-02,Rejected,resume_08.pdf
+Fictional Company 29,Frontend Developer,2026-11-03,Applied,resume_09.pdf
+Fictional Company 30,IT Support Engineer,2026-10-16,Interview,resume_10.pdf
